@@ -1,0 +1,1649 @@
+{
+  "attackDistribution": {
+    "Unknown/Zero-Day": 48,
+    "DoS Hulk": 21,
+    "PortScan": 12,
+    "DoS GoldenEye": 6,
+    "DDoS": 5,
+    "SSH-Patator": 4,
+    "FTP-Patator": 4,
+    "DoS slowloris": 4,
+    "Infiltration": 3,
+    "Web Attack Brute Force": 3,
+    "Web Attack XSS": 2,
+    "Web Attack SQL Injection": 2,
+    "Heartbleed": 1,
+    "Bot": 1
+  },
+  "severityBreakdown": {
+    "HIGH": 70,
+    "CRITICAL": 32,
+    "MEDIUM": 14
+  },
+  "tacticBreakdown": {
+    "Discovery": 48,
+    "Impact": 36,
+    "Reconnaissance": 12,
+    "Credential Access": 12,
+    "Initial Access": 7,
+    "Command and Control": 1
+  },
+  "riskTimeline": [
+    {
+      "timestamp": "2026-01-14 23:40:38.805175",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-14 14:36:56.086258",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-14 07:12:02.141687",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-14 04:40:53.587425",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Web Attack SQL Injection"
+    },
+    {
+      "timestamp": "2026-01-14 00:58:16.349692",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-13 08:13:24.190815",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-12 02:12:10.804641",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-11 19:20:42.510205",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DDoS"
+    },
+    {
+      "timestamp": "2026-01-11 18:13:18.154248",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-11 17:56:02.785152",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-11 16:06:59.230908",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Infiltration"
+    },
+    {
+      "timestamp": "2026-01-11 11:01:45.311603",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-10 16:27:38.205331",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-10 16:03:26.699628",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-09 14:22:14.872766",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-09 14:10:17.134233",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Infiltration"
+    },
+    {
+      "timestamp": "2026-01-09 13:08:07.416297",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-09 06:14:06.124825",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-09 05:54:39.584973",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Web Attack SQL Injection"
+    },
+    {
+      "timestamp": "2026-01-08 20:50:06.297733",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Infiltration"
+    },
+    {
+      "timestamp": "2026-01-08 15:11:19.848519",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-07 12:55:34.426721",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-07 05:45:58.229600",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-06 21:03:22.854653",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DDoS"
+    },
+    {
+      "timestamp": "2026-01-05 22:03:12.576907",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-04 14:34:58.305604",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-04 14:14:35.159135",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-04 05:18:52.775148",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-03 18:39:24.032385",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-03 14:43:42.786273",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "Heartbleed"
+    },
+    {
+      "timestamp": "2026-01-03 13:58:25.834289",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DDoS"
+    },
+    {
+      "timestamp": "2026-01-03 08:12:35.469878",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-03 05:08:39.847874",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DDoS"
+    },
+    {
+      "timestamp": "2026-01-02 14:16:22.215429",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-02 06:45:50.775655",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-02 06:37:12.596388",
+      "risk_score": 100,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS GoldenEye"
+    },
+    {
+      "timestamp": "2026-01-01 11:03:59.403379",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DoS Hulk"
+    },
+    {
+      "timestamp": "2026-01-01 01:18:30.359463",
+      "risk_score": 100,
+      "severity": "CRITICAL",
+      "detected_attack_type": "DDoS"
+    },
+    {
+      "timestamp": "2026-01-06 17:52:28.907724",
+      "risk_score": 98,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS slowloris"
+    },
+    {
+      "timestamp": "2026-01-06 06:29:37.427858",
+      "risk_score": 98,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS slowloris"
+    },
+    {
+      "timestamp": "2026-01-04 08:07:29.010319",
+      "risk_score": 98,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS slowloris"
+    },
+    {
+      "timestamp": "2026-01-03 09:50:57.634791",
+      "risk_score": 98,
+      "severity": "HIGH",
+      "detected_attack_type": "DoS slowloris"
+    },
+    {
+      "timestamp": "2026-01-14 15:24:45.090355",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-13 22:06:32.360639",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-13 12:00:57.882391",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-13 06:05:56.207424",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-12 18:33:26.427645",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-11 13:58:29.703207",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-11 13:09:45.868502",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-09 20:28:16.669407",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-08 18:33:57.197831",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-08 10:41:34.135949",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-08 07:21:01.735400",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-07 15:05:15.846252",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-07 12:02:20.207193",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-06 19:06:47.763347",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-06 10:23:09.570817",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-04 23:51:53.387458",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-04 21:28:51.466722",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-04 10:38:58.639603",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-04 10:26:22.938064",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-03 20:58:02.315123",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-01 11:22:58.581004",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-01 01:27:58.236584",
+      "risk_score": 97,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-14 11:10:33.205500",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-14 02:35:22.464897",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "SSH-Patator"
+    },
+    {
+      "timestamp": "2026-01-12 13:46:34.366751",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-12 00:21:37.206862",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-11 14:03:23.731465",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-11 04:16:32.391851",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-10 20:40:38.464811",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-09 14:26:01.434465",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-09 13:14:13.376244",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-09 05:39:29.643650",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-08 23:45:55.741163",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-08 11:33:04.164972",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-07 18:26:43.680670",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-07 15:54:23.680962",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-07 08:59:53.926098",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-06 21:11:41.110638",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-06 08:48:11.442909",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-06 07:12:59.873825",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-05 22:14:54.459081",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-05 20:55:56.542546",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-05 08:00:23.827443",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-03 19:17:27.596077",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-03 06:21:32.060946",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-03 04:04:30.071437",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "SSH-Patator"
+    },
+    {
+      "timestamp": "2026-01-03 02:08:25.860321",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-02 08:02:19.536970",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-02 06:17:09.693473",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-01 22:30:16.604684",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "Unknown/Zero-Day"
+    },
+    {
+      "timestamp": "2026-01-01 18:16:20.435952",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "SSH-Patator"
+    },
+    {
+      "timestamp": "2026-01-01 06:52:07.832409",
+      "risk_score": 96,
+      "severity": "HIGH",
+      "detected_attack_type": "SSH-Patator"
+    },
+    {
+      "timestamp": "2026-01-13 05:01:37.363704",
+      "risk_score": 94,
+      "severity": "HIGH",
+      "detected_attack_type": "FTP-Patator"
+    },
+    {
+      "timestamp": "2026-01-10 01:45:34.418069",
+      "risk_score": 94,
+      "severity": "HIGH",
+      "detected_attack_type": "FTP-Patator"
+    },
+    {
+      "timestamp": "2026-01-09 12:19:52.737103",
+      "risk_score": 94,
+      "severity": "HIGH",
+      "detected_attack_type": "FTP-Patator"
+    },
+    {
+      "timestamp": "2026-01-02 22:27:51.957007",
+      "risk_score": 93,
+      "severity": "HIGH",
+      "detected_attack_type": "FTP-Patator"
+    },
+    {
+      "timestamp": "2026-01-08 07:52:13.486353",
+      "risk_score": 92,
+      "severity": "HIGH",
+      "detected_attack_type": "Bot"
+    },
+    {
+      "timestamp": "2026-01-07 07:38:11.171628",
+      "risk_score": 90,
+      "severity": "HIGH",
+      "detected_attack_type": "Web Attack Brute Force"
+    },
+    {
+      "timestamp": "2026-01-01 04:37:45.088964",
+      "risk_score": 90,
+      "severity": "HIGH",
+      "detected_attack_type": "Web Attack Brute Force"
+    },
+    {
+      "timestamp": "2026-01-01 06:48:27.860676",
+      "risk_score": 89,
+      "severity": "HIGH",
+      "detected_attack_type": "Web Attack Brute Force"
+    },
+    {
+      "timestamp": "2026-01-13 19:34:24.135104",
+      "risk_score": 81,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-13 18:54:49.354910",
+      "risk_score": 81,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-09 09:06:20.060347",
+      "risk_score": 81,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-13 15:54:50.881467",
+      "risk_score": 80,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-13 07:29:10.555420",
+      "risk_score": 80,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-13 01:04:34.389490",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-11 23:39:59.756422",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-10 13:29:34.891321",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-08 19:42:52.429016",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-06 21:10:28.988833",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-04 14:15:30.642753",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-01 11:29:03.415459",
+      "risk_score": 68,
+      "severity": "MEDIUM",
+      "detected_attack_type": "PortScan"
+    },
+    {
+      "timestamp": "2026-01-07 05:51:59.967580",
+      "risk_score": 66,
+      "severity": "MEDIUM",
+      "detected_attack_type": "Web Attack XSS"
+    },
+    {
+      "timestamp": "2026-01-02 16:16:45.800434",
+      "risk_score": 66,
+      "severity": "MEDIUM",
+      "detected_attack_type": "Web Attack XSS"
+    }
+  ],
+  "liveFeed": [
+    {
+      "timestamp": "2026-01-14 23:40:38.805175",
+      "src_ip": "224.150.22.221",
+      "dst_ip": "192.168.145.89",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-14 14:36:56.086258",
+      "src_ip": "109.27.169.223",
+      "dst_ip": "192.168.82.133",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-14 07:12:02.141687",
+      "src_ip": "103.157.151.94",
+      "dst_ip": "172.25.60.199",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-14 04:40:53.587425",
+      "src_ip": "76.141.167.138",
+      "dst_ip": "172.29.86.115",
+      "detected_attack_type": "Web Attack SQL Injection",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-013"
+    },
+    {
+      "timestamp": "2026-01-14 00:58:16.349692",
+      "src_ip": "51.214.20.95",
+      "dst_ip": "192.168.18.189",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-13 08:13:24.190815",
+      "src_ip": "158.88.167.38",
+      "dst_ip": "10.221.35.160",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-12 02:12:10.804641",
+      "src_ip": "52.126.50.46",
+      "dst_ip": "192.168.65.223",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-11 19:20:42.510205",
+      "src_ip": "39.14.138.26",
+      "dst_ip": "192.168.10.185",
+      "detected_attack_type": "DDoS",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-003"
+    },
+    {
+      "timestamp": "2026-01-11 18:13:18.154248",
+      "src_ip": "204.141.117.251",
+      "dst_ip": "192.168.184.40",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-11 17:56:02.785152",
+      "src_ip": "105.43.48.88",
+      "dst_ip": "192.168.253.27",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-11 16:06:59.230908",
+      "src_ip": "141.103.95.57",
+      "dst_ip": "172.17.245.100",
+      "detected_attack_type": "Infiltration",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-012"
+    },
+    {
+      "timestamp": "2026-01-11 11:01:45.311603",
+      "src_ip": "112.228.245.89",
+      "dst_ip": "172.28.232.29",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-10 16:27:38.205331",
+      "src_ip": "29.13.89.60",
+      "dst_ip": "172.30.147.100",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-10 16:03:26.699628",
+      "src_ip": "217.144.84.109",
+      "dst_ip": "172.21.48.127",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-09 14:22:14.872766",
+      "src_ip": "81.92.42.156",
+      "dst_ip": "10.135.76.179",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-09 14:10:17.134233",
+      "src_ip": "255.112.217.110",
+      "dst_ip": "192.168.128.62",
+      "detected_attack_type": "Infiltration",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-012"
+    },
+    {
+      "timestamp": "2026-01-09 13:08:07.416297",
+      "src_ip": "15.83.68.137",
+      "dst_ip": "172.17.62.141",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-09 06:14:06.124825",
+      "src_ip": "201.137.149.171",
+      "dst_ip": "172.23.119.0",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-09 05:54:39.584973",
+      "src_ip": "184.173.168.143",
+      "dst_ip": "192.168.107.57",
+      "detected_attack_type": "Web Attack SQL Injection",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-013"
+    },
+    {
+      "timestamp": "2026-01-08 20:50:06.297733",
+      "src_ip": "12.209.35.145",
+      "dst_ip": "10.168.205.54",
+      "detected_attack_type": "Infiltration",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-012"
+    },
+    {
+      "timestamp": "2026-01-08 15:11:19.848519",
+      "src_ip": "255.87.71.50",
+      "dst_ip": "172.25.184.47",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-07 12:55:34.426721",
+      "src_ip": "161.139.15.123",
+      "dst_ip": "10.68.125.6",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-07 05:45:58.229600",
+      "src_ip": "81.163.85.85",
+      "dst_ip": "172.30.17.77",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-06 21:03:22.854653",
+      "src_ip": "174.170.137.251",
+      "dst_ip": "10.85.54.194",
+      "detected_attack_type": "DDoS",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-003"
+    },
+    {
+      "timestamp": "2026-01-05 22:03:12.576907",
+      "src_ip": "87.32.208.149",
+      "dst_ip": "10.228.82.199",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-04 14:34:58.305604",
+      "src_ip": "118.51.82.4",
+      "dst_ip": "10.34.103.163",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-04 14:14:35.159135",
+      "src_ip": "35.7.104.101",
+      "dst_ip": "192.168.207.207",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-04 05:18:52.775148",
+      "src_ip": "110.100.26.169",
+      "dst_ip": "172.18.209.20",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-03 18:39:24.032385",
+      "src_ip": "101.158.210.169",
+      "dst_ip": "10.84.1.55",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-03 14:43:42.786273",
+      "src_ip": "88.81.186.212",
+      "dst_ip": "172.19.170.144",
+      "detected_attack_type": "Heartbleed",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-014"
+    },
+    {
+      "timestamp": "2026-01-03 13:58:25.834289",
+      "src_ip": "255.101.229.243",
+      "dst_ip": "10.254.141.158",
+      "detected_attack_type": "DDoS",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-003"
+    },
+    {
+      "timestamp": "2026-01-03 08:12:35.469878",
+      "src_ip": "101.255.37.182",
+      "dst_ip": "10.119.252.252",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-03 05:08:39.847874",
+      "src_ip": "41.30.146.252",
+      "dst_ip": "192.168.86.40",
+      "detected_attack_type": "DDoS",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-003"
+    },
+    {
+      "timestamp": "2026-01-02 14:16:22.215429",
+      "src_ip": "12.117.120.102",
+      "dst_ip": "172.31.99.151",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-02 06:45:50.775655",
+      "src_ip": "193.157.87.209",
+      "dst_ip": "10.201.53.29",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-02 06:37:12.596388",
+      "src_ip": "223.112.46.238",
+      "dst_ip": "10.254.211.30",
+      "detected_attack_type": "DoS GoldenEye",
+      "severity": "HIGH",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-004"
+    },
+    {
+      "timestamp": "2026-01-01 11:03:59.403379",
+      "src_ip": "151.45.117.167",
+      "dst_ip": "192.168.166.115",
+      "detected_attack_type": "DoS Hulk",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-001"
+    },
+    {
+      "timestamp": "2026-01-01 01:18:30.359463",
+      "src_ip": "49.252.211.148",
+      "dst_ip": "192.168.138.189",
+      "detected_attack_type": "DDoS",
+      "severity": "CRITICAL",
+      "risk_score": 100,
+      "rule_id": "SIGMA-NET-003"
+    },
+    {
+      "timestamp": "2026-01-06 17:52:28.907724",
+      "src_ip": "138.182.154.176",
+      "dst_ip": "10.19.199.182",
+      "detected_attack_type": "DoS slowloris",
+      "severity": "HIGH",
+      "risk_score": 98,
+      "rule_id": "SIGMA-NET-007"
+    },
+    {
+      "timestamp": "2026-01-06 06:29:37.427858",
+      "src_ip": "151.154.227.67",
+      "dst_ip": "10.238.182.123",
+      "detected_attack_type": "DoS slowloris",
+      "severity": "HIGH",
+      "risk_score": 98,
+      "rule_id": "SIGMA-NET-007"
+    },
+    {
+      "timestamp": "2026-01-04 08:07:29.010319",
+      "src_ip": "183.175.92.46",
+      "dst_ip": "10.250.241.77",
+      "detected_attack_type": "DoS slowloris",
+      "severity": "HIGH",
+      "risk_score": 98,
+      "rule_id": "SIGMA-NET-007"
+    },
+    {
+      "timestamp": "2026-01-03 09:50:57.634791",
+      "src_ip": "16.177.249.97",
+      "dst_ip": "192.168.61.93",
+      "detected_attack_type": "DoS slowloris",
+      "severity": "HIGH",
+      "risk_score": 98,
+      "rule_id": "SIGMA-NET-007"
+    },
+    {
+      "timestamp": "2026-01-14 15:24:45.090355",
+      "src_ip": "62.193.3.38",
+      "dst_ip": "10.204.138.0",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-13 22:06:32.360639",
+      "src_ip": "40.184.237.48",
+      "dst_ip": "10.39.213.29",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-13 12:00:57.882391",
+      "src_ip": "190.164.224.4",
+      "dst_ip": "10.226.110.118",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-13 06:05:56.207424",
+      "src_ip": "126.227.45.202",
+      "dst_ip": "172.26.237.34",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-12 18:33:26.427645",
+      "src_ip": "55.122.117.70",
+      "dst_ip": "172.18.35.143",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-11 13:58:29.703207",
+      "src_ip": "170.55.32.163",
+      "dst_ip": "172.27.136.224",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-11 13:09:45.868502",
+      "src_ip": "182.191.146.231",
+      "dst_ip": "10.157.5.27",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-09 20:28:16.669407",
+      "src_ip": "250.241.175.104",
+      "dst_ip": "10.95.79.130",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-08 18:33:57.197831",
+      "src_ip": "26.52.105.153",
+      "dst_ip": "10.138.249.207",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-08 10:41:34.135949",
+      "src_ip": "177.249.153.63",
+      "dst_ip": "10.91.132.88",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-08 07:21:01.735400",
+      "src_ip": "39.8.11.141",
+      "dst_ip": "10.166.153.129",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-07 15:05:15.846252",
+      "src_ip": "137.139.57.36",
+      "dst_ip": "192.168.241.194",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-07 12:02:20.207193",
+      "src_ip": "5.49.160.197",
+      "dst_ip": "10.9.46.94",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-06 19:06:47.763347",
+      "src_ip": "235.141.29.194",
+      "dst_ip": "10.59.29.84",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-06 10:23:09.570817",
+      "src_ip": "46.139.117.32",
+      "dst_ip": "172.22.158.154",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-04 23:51:53.387458",
+      "src_ip": "174.184.211.193",
+      "dst_ip": "10.157.68.87",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-04 21:28:51.466722",
+      "src_ip": "134.97.75.96",
+      "dst_ip": "10.80.7.72",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-04 10:38:58.639603",
+      "src_ip": "240.145.129.147",
+      "dst_ip": "10.190.25.0",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-04 10:26:22.938064",
+      "src_ip": "46.40.228.19",
+      "dst_ip": "10.125.75.71",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-03 20:58:02.315123",
+      "src_ip": "175.7.233.118",
+      "dst_ip": "10.111.78.208",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-01 11:22:58.581004",
+      "src_ip": "70.67.99.73",
+      "dst_ip": "192.168.23.178",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-01 01:27:58.236584",
+      "src_ip": "47.48.64.36",
+      "dst_ip": "192.168.240.238",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 97,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-14 11:10:33.205500",
+      "src_ip": "255.237.79.253",
+      "dst_ip": "10.21.184.255",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-14 02:35:22.464897",
+      "src_ip": "233.21.135.97",
+      "dst_ip": "192.168.148.100",
+      "detected_attack_type": "SSH-Patator",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-006"
+    },
+    {
+      "timestamp": "2026-01-12 13:46:34.366751",
+      "src_ip": "88.227.143.34",
+      "dst_ip": "10.16.156.176",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-12 00:21:37.206862",
+      "src_ip": "42.215.237.14",
+      "dst_ip": "172.16.236.8",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-11 14:03:23.731465",
+      "src_ip": "175.61.40.249",
+      "dst_ip": "172.17.246.121",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-11 04:16:32.391851",
+      "src_ip": "8.210.158.20",
+      "dst_ip": "172.25.50.16",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-10 20:40:38.464811",
+      "src_ip": "60.81.35.152",
+      "dst_ip": "172.25.218.224",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-09 14:26:01.434465",
+      "src_ip": "61.252.141.23",
+      "dst_ip": "10.208.81.105",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-09 13:14:13.376244",
+      "src_ip": "211.152.164.0",
+      "dst_ip": "10.24.173.63",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-09 05:39:29.643650",
+      "src_ip": "57.183.7.224",
+      "dst_ip": "192.168.129.181",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-08 23:45:55.741163",
+      "src_ip": "132.6.228.163",
+      "dst_ip": "10.137.133.24",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-08 11:33:04.164972",
+      "src_ip": "141.105.22.235",
+      "dst_ip": "172.22.143.145",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-07 18:26:43.680670",
+      "src_ip": "43.245.220.22",
+      "dst_ip": "172.23.216.57",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-07 15:54:23.680962",
+      "src_ip": "16.155.92.19",
+      "dst_ip": "10.142.208.80",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-07 08:59:53.926098",
+      "src_ip": "24.113.153.211",
+      "dst_ip": "172.23.53.105",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-06 21:11:41.110638",
+      "src_ip": "162.123.53.97",
+      "dst_ip": "172.27.105.162",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-06 08:48:11.442909",
+      "src_ip": "121.237.200.168",
+      "dst_ip": "192.168.78.83",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-06 07:12:59.873825",
+      "src_ip": "192.191.81.200",
+      "dst_ip": "172.30.129.210",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-05 22:14:54.459081",
+      "src_ip": "5.185.15.24",
+      "dst_ip": "10.252.155.111",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-05 20:55:56.542546",
+      "src_ip": "176.216.6.235",
+      "dst_ip": "10.164.173.148",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-05 08:00:23.827443",
+      "src_ip": "255.17.165.91",
+      "dst_ip": "192.168.234.95",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-03 19:17:27.596077",
+      "src_ip": "132.241.193.151",
+      "dst_ip": "10.42.101.228",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-03 06:21:32.060946",
+      "src_ip": "130.223.198.228",
+      "dst_ip": "192.168.14.50",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-03 04:04:30.071437",
+      "src_ip": "149.133.44.218",
+      "dst_ip": "10.165.92.209",
+      "detected_attack_type": "SSH-Patator",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-006"
+    },
+    {
+      "timestamp": "2026-01-03 02:08:25.860321",
+      "src_ip": "145.211.237.244",
+      "dst_ip": "192.168.10.4",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-02 08:02:19.536970",
+      "src_ip": "179.46.28.160",
+      "dst_ip": "10.140.77.162",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-02 06:17:09.693473",
+      "src_ip": "133.109.214.250",
+      "dst_ip": "172.25.58.11",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-01 22:30:16.604684",
+      "src_ip": "134.22.153.241",
+      "dst_ip": "10.253.191.71",
+      "detected_attack_type": "Unknown/Zero-Day",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-000"
+    },
+    {
+      "timestamp": "2026-01-01 18:16:20.435952",
+      "src_ip": "22.33.106.236",
+      "dst_ip": "10.231.99.129",
+      "detected_attack_type": "SSH-Patator",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-006"
+    },
+    {
+      "timestamp": "2026-01-01 06:52:07.832409",
+      "src_ip": "198.39.5.123",
+      "dst_ip": "10.79.159.65",
+      "detected_attack_type": "SSH-Patator",
+      "severity": "HIGH",
+      "risk_score": 96,
+      "rule_id": "SIGMA-NET-006"
+    },
+    {
+      "timestamp": "2026-01-13 05:01:37.363704",
+      "src_ip": "42.179.241.104",
+      "dst_ip": "172.23.56.224",
+      "detected_attack_type": "FTP-Patator",
+      "severity": "HIGH",
+      "risk_score": 94,
+      "rule_id": "SIGMA-NET-005"
+    },
+    {
+      "timestamp": "2026-01-10 01:45:34.418069",
+      "src_ip": "207.88.126.55",
+      "dst_ip": "172.23.0.180",
+      "detected_attack_type": "FTP-Patator",
+      "severity": "HIGH",
+      "risk_score": 94,
+      "rule_id": "SIGMA-NET-005"
+    },
+    {
+      "timestamp": "2026-01-09 12:19:52.737103",
+      "src_ip": "41.51.217.176",
+      "dst_ip": "172.16.38.61",
+      "detected_attack_type": "FTP-Patator",
+      "severity": "HIGH",
+      "risk_score": 94,
+      "rule_id": "SIGMA-NET-005"
+    },
+    {
+      "timestamp": "2026-01-02 22:27:51.957007",
+      "src_ip": "97.249.24.217",
+      "dst_ip": "172.16.24.23",
+      "detected_attack_type": "FTP-Patator",
+      "severity": "HIGH",
+      "risk_score": 93,
+      "rule_id": "SIGMA-NET-005"
+    },
+    {
+      "timestamp": "2026-01-08 07:52:13.486353",
+      "src_ip": "250.240.10.239",
+      "dst_ip": "172.16.181.22",
+      "detected_attack_type": "Bot",
+      "severity": "HIGH",
+      "risk_score": 92,
+      "rule_id": "SIGMA-NET-009"
+    },
+    {
+      "timestamp": "2026-01-07 07:38:11.171628",
+      "src_ip": "132.167.235.150",
+      "dst_ip": "172.24.245.140",
+      "detected_attack_type": "Web Attack Brute Force",
+      "severity": "HIGH",
+      "risk_score": 90,
+      "rule_id": "SIGMA-NET-010"
+    }
+  ],
+  "modelMetrics": {
+    "XGBoost": {
+      "f1_macro": 0.6482,
+      "precision_macro": 0.6903,
+      "recall_macro": 0.6405
+    },
+    "IsolationForest": {
+      "f1_attack_detection": 0.4027,
+      "precision_attack_detection": 0.3846,
+      "recall_attack_detection": 0.4225
+    },
+    "Ensemble": {
+      "f1_attack_detection": 0.7273,
+      "precision_attack_detection": 0.5862,
+      "recall_attack_detection": 0.9577,
+      "false_positive_reduction_pct": 0.0
+    }
+  }
+}
